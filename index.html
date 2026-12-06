@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Переход в Т-Банк...</title>
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const target = params.get('u');
+        if (target) {
+            window.location.replace("bank100000000004://" + target);
+        }
+    </script>
+</head>
+<body>
+    <p>Открываю приложение Т-Банка...</p>
+</body>
+</html>
